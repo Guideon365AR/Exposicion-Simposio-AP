@@ -20,7 +20,7 @@ export function VideoHub() {
       id: 'slides',
       title: 'Presentación Explicativa Completa: Arquitectura y Métricas',
       subtitle: 'Despliegue de las 3 capas tecnológicas, analítica predictiva y resultados',
-      src: '/assets/aistudio/Transformaci_n_Digital_SRP_UNR__1__0c398983.mp4',
+      src: '/assets/aistudio/Transformacion_Digital_SRP_UNR.mp4',
       badge: 'Video Explicativo Completo',
       description:
         'Video oficial con voz en off que detalla el diagnóstico inicial (el "Antes"), los 3 pilares del plan integral (TOGAF/ADKAR/IoT), la arquitectura de 3 capas (SGD-SRP, Cloud privada e IA predictiva con mapas de calor espaciotemporales) y los indicadores de impacto cuantificable.'
