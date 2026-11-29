@@ -47,10 +47,11 @@ export function Navbar() {
           {/* Zone 1: Wordmark display face */}
           <a
             href="#"
-            className="text-base md:text-lg font-bold tracking-tight text-white whitespace-nowrap shrink-0 hover:text-purple-300 transition-colors flex items-center gap-2"
+            className="text-xl md:text-2xl font-bold tracking-tight text-white whitespace-nowrap shrink-0 hover:text-purple-300 transition-colors flex items-center gap-2"
           >
             <span className="w-2.5 h-2.5 rounded-full bg-purple-500 inline-block shadow-[0_0_10px_rgba(168,85,247,0.8)]" />
-            <span>VII SIMPOSIO ADMINISTRACIÓN PÚBLICA ROSARIO · UNR</span>
+            <span>VII SIMPOSIO ADMINISTRACIÓN PÚBLICA</span>
+            <span className="ml-4 text-sm md:text-base font-semibold">ROSARIO · UNR</span>
           </a>
 
           {/* Zone 2: Nav links */}
