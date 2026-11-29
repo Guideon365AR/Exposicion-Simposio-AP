@@ -45,7 +45,7 @@ export default function App() {
         <section className="py-12 md:py-16 bg-slate-950 border-t border-purple-900/20">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <AudioPlayer
-              src="/assets/aistudio/ElevenLabs_2026-11-06T15_56_49_Guideon_ivc_s50_sim95_v4_4b8892c2.mp3"
+              src="/assets/aistudio/alocucion.mp3"
               title="Audio Oficial de la Ponencia · Locución completa de Gustavo Núñez en el Congreso"
             />
           </div>
