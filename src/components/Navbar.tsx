@@ -1,11 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Calendar, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
-interface NavbarProps {
-  onOpenCalendar: () => void;
-}
-
-export function Navbar({ onOpenCalendar }: NavbarProps) {
+export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -79,26 +75,8 @@ export function Navbar({ onOpenCalendar }: NavbarProps) {
             </a>
           </nav>
 
-          {/* Zone 3: 1 Primary Action */}
-          <div className="hidden sm:flex items-center gap-3 shrink-0">
-            <button
-              onClick={onOpenCalendar}
-              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-purple-600 hover:bg-purple-500 rounded-lg shadow-sm shadow-purple-950 transition-all active:scale-[0.98] whitespace-nowrap shrink-0"
-            >
-              <Calendar className="w-3.5 h-3.5" />
-              <span>Agendar Ponencia (4/11)</span>
-            </button>
-          </div>
-
           {/* Mobile hamburger */}
           <div className="flex items-center gap-2 lg:hidden">
-            <button
-              onClick={onOpenCalendar}
-              className="p-2 text-xs font-semibold text-white bg-purple-600 rounded-lg sm:hidden"
-              aria-label="Agendar"
-            >
-              <Calendar className="w-4 h-4" />
-            </button>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2 text-slate-300 hover:text-white rounded-lg bg-slate-900 border border-slate-800"
@@ -155,18 +133,6 @@ export function Navbar({ onOpenCalendar }: NavbarProps) {
           >
             Programa del Congreso
           </a>
-          <div className="pt-2">
-            <button
-              onClick={() => {
-                setMobileMenuOpen(false);
-                onOpenCalendar();
-              }}
-              className="w-full py-2.5 px-4 text-center text-sm font-semibold text-white bg-purple-600 rounded-lg flex items-center justify-center gap-2"
-            >
-              <Calendar className="w-4 h-4" />
-              <span>Agendar Ponencia (Miércoles 4/11 · 16h)</span>
-            </button>
-          </div>
         </div>
       )}
     </header>
